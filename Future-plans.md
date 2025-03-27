@@ -3,7 +3,7 @@
  I plan on adding more RK puppets to the RK decision category. I know there are many mods that do this, but many are to maximalistic or otherwise unrealistic. I plan on editing other mods and editing/smoothing the edges before integration into this mod.
  Possible Puppets:
   - RK Bohemia-Moravia (new cosmetics and renames the cities)
-  - Kingdom of Poland
+  - Duchy of Poland
   - Teutonic Order (Estland with new cosmetic tag and flag)
   - RK Moscowien
   - RK Kaukasien (possibly Georgian formable?)
