@@ -18,8 +18,3 @@
 - Added NEW loading screen pictures! These are real, historical photographs.
 - Dozens of all NEW flags for many nations, including dedicated reichskommisariat flags!
 - Adds new releasable nations of Quebec, Greenland, New England, and Newfoundland and Labrador, as well as Slovakia (already in game but with no starting cores).
-
-### Bugs/errors:
-- There are errors coming from the <i>Form Scandinavia</i> file (scripted effect). These are due to errors in the scope. However, they do not appear to affect gameplay.
-- There are errors coming from the <i>events/Italy.txt</i> file due to "Malformed tokens". They also do not appear to affect gameplay.
-- There are errors coming from the </i>map/buildings.txt</i> file. These are because of the fact that I did not copy and refactor file to alter the buildings supposedly found within the new map states I created. However, these too don't affect gameplay.
